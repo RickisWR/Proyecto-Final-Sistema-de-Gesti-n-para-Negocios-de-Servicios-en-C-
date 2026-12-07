@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Database/">
+    <File Path="Instalar_BaseDatos.bat" />
+    <File Path="schema.sql" />
+    <File Path="seed.sql" />
+  </Folder>
+  <Project Path="SistemaSoporteTI/SoporteTI.UI.csproj" />
+  <Project Path="SoporteTI.Data/SoporteTI.Data.csproj" />
+  <Project Path="SoporteTI.Domain/SoporteTI.Domain.csproj" />
+  <Project Path="SoporteTI.Services/SoporteTI.Services.csproj" />
+  <Project Path="SoporteTI.Tests/SoporteTI.Tests.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\bin\Release\net10.0\SoporteTI.Data.deps.json
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\bin\Release\net10.0\SoporteTI.Data.dll
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\bin\Release\net10.0\SoporteTI.Data.pdb
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\bin\Release\net10.0\SoporteTI.Domain.dll
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\bin\Release\net10.0\SoporteTI.Domain.pdb
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.csproj.AssemblyReference.cache
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.AssemblyInfoInputs.cache
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.AssemblyInfo.cs
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.csproj.CoreCompileInputs.cache
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteT.D3092760.Up2Date
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.dll
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\refint\SoporteTI.Data.dll
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\SoporteTI.Data.pdb
+C:\Users\Richi\source\repos\SistemaSoporteTI\SoporteTI.Data\obj\Release\net10.0\ref\SoporteTI.Data.dll
